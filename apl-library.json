@@ -1,20 +1,20 @@
 {
-  "name": "systembridgemodels",
-  "package": "systembridgemodels",
-  "version": "1.0.0",
-  "title": "مكتبة systembridgemodels للغة APL",
-  "description": "مكتبة systembridgemodels للغة APL. كلمات عربية للغة APL تلف حزمة systembridgemodels.",
-  "entry": "systembridgemodels_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "systembridgemodels"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "systembridgemodels"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-systembridgemodels"
+ "name": "systembridgemodels",
+ "package": "systembridgemodels",
+ "version": "1.0.0",
+ "title": "مكتبة systembridgemodels للغة APL",
+ "description": "نماذج بيانات جسر النظام بأسماء عربية: الأفعال والمسارات.",
+ "entry": "systembridgemodels_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "systembridgemodels"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "systembridgemodels"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-systembridgemodels"
 }
